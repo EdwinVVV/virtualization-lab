@@ -7,7 +7,7 @@ Build and document a home virtualization environment to simulate a real-world IT
 
 ## Environment Overview
 
-- **Hypervisor:** (VMware / Hyper-V / Proxmox / VirtualBox — update this)
+- **Hypervisor:** (VMware / Hyper-V / Proxmox / VirtualBox)
 - **Host OS:** 
 - **Hardware Specs:** 
 - **Network Type:** (NAT / Bridged / Internal)
